@@ -10,7 +10,7 @@ This research also has to scope achieve SOTA using Quantum Neural Networks
 Symmetry and Sparsity are the only factors that remains to adjusted in the Nonlinearlity i.e. Shared Lagrangian MUltipliers and Shared elementes of the Linear Matrix
 to proactically achieve SOTA using just a single layer , no Hidden Layer as well (as required in Universal Approximation Theorem)...
 
-# This research is direct implementation of the Compact Lagrangian NN discussed in 
+This research is direct implementation of the Compact Lagrangian NN discussed in 
 
 Dual form of Feedforward NN for classification
 June 2026
@@ -19,7 +19,7 @@ LicenseCC BY 4.0
 Akshay Patil
 
 
-References in Implementation ->
+# References in Implementation ->
 
 Geometric Deep Learning in Convolution Neural Networks as Attention Mechanism
 December 2026
@@ -48,4 +48,4 @@ SOTA for Image Classification using Quantum Linear Circuits
 July 2025
 DOI: 10.13140/RG.2.2.12990.80962
 LicenseCC BY 4.0
-Akshay PatilAkshay Patil
+Akshay Patil
