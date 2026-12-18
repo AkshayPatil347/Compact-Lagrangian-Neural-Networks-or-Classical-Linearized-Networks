@@ -1,14 +1,14 @@
 # Compact-Lagrangian-Neural-Networks-or-Classical-Linearized-Networks
 
-# This network was first introduced by me in Dual of FeedForward NN (there Shanon Number of Classifiers were used here same as number of classes) as well as Complete Comprehensive
-# Guide to SVM's , ECOC research ..
-# Also Similar concept (in the context of Square Unitary Dynamic Matrices was introduced in SOTA using Quantum Linearized Netwroks Version 1 and 2 and also my recent research
-# on Geometric Deep Learning in CNN's using Attention Mechanism.) All Researches are available on my Research Gate Profile...
-# Gives the Same accuracy as Feedforward NN with just a single dynamic Layer , i.e. seperate Linear Matrix for seperate Datapoint sewed together by Lagrangian Multipliers...
-# Different types of Lagrangian NN Strategies as discussed in my researches can be implemented here , also in Information Theory Encoded Lagrangian NN
-# This research also has to scope achieve SOTA using Quantum Neural Networks
-# Symmetry and Sparsity are the only factors that remains to adjusted in the Nonlinearlity i.e. Shared Lagrangian MUltipliers and Shared elementes of the Linear Matrix
-# to proactically achieve SOTA using just a single layer , no Hidden Layer as well (as required in Universal Approximation Theorem)...
+This network was first introduced by me in Dual of FeedForward NN (there Shanon Number of Classifiers were used here same as number of classes) as well as Complete Comprehensive
+Guide to SVM's , ECOC research ..
+Also Similar concept (in the context of Square Unitary Dynamic Matrices was introduced in SOTA using Quantum Linearized Netwroks Version 1 and 2 and also my recent research
+on Geometric Deep Learning in CNN's using Attention Mechanism.) All Researches are available on my Research Gate Profile...
+Gives the Same accuracy as Feedforward NN with just a single dynamic Layer , i.e. seperate Linear Matrix for seperate Datapoint sewed together by Lagrangian Multipliers...
+Different types of Lagrangian NN Strategies as discussed in my researches can be implemented here , also in Information Theory Encoded Lagrangian NN
+This research also has to scope achieve SOTA using Quantum Neural Networks
+Symmetry and Sparsity are the only factors that remains to adjusted in the Nonlinearlity i.e. Shared Lagrangian MUltipliers and Shared elementes of the Linear Matrix
+to proactically achieve SOTA using just a single layer , no Hidden Layer as well (as required in Universal Approximation Theorem)...
 
 # This research is direct implementation of the Compact Lagrangian NN discussed in 
 
